@@ -40,7 +40,7 @@ I am a Computer Science undergraduate at Lahore University of Management Science
 | :--- | :--- | :--- |
 | **Transformer LM from Scratch** | 19.27M-param decoder-only Transformer (RMSNorm, RoPE, SwiGLU, GQA) in PyTorch on TinyStories; **5.39 val perplexity** at 10k updates | [`cs5326-pa1`](https://github.com/TalhaHassanUlHaq/cs5326-pa1) |
 | **Instruction Tuning & DPO** | Response-masked SFT and DPO for Qwen2.5-0.5B (30k instructions, two 15k preference datasets); 600 blinded pairwise judgments | [`model-alignment`](https://github.com/TalhaHassanUlHaq/model-alignment) |
-| **LiTS17 Liver & Tumor Segmentation** | 3-class CT slice U-Net vs. segmentation autoencoder on case-level split (**0.822** vs. **0.676** validation Dice) | — |
+| **LiTS17 Liver & Tumor Segmentation** | 3-class CT slice U-Net vs. segmentation autoencoder on case-level split (**0.822** vs. **0.676** validation Dice) | [`lits17-liver-tumor-segmentation`](https://github.com/TalhaHassanUlHaq/lits17-liver-tumor-segmentation) |
 
 ---
 
